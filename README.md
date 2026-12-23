@@ -16,8 +16,6 @@ Use fasty instead
 -WinUİ 3
 -
 Very Windows 11 Uİ
-
-Use Fasty no ai thingys
 -
 -We make default search engine as DuckDuckGo and we deleted all Aİ Buttons and pop-ups no more dont wanted things
 

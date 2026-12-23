@@ -13,8 +13,10 @@ its a browser with chromium but the goal is its faster than others
 -
 Use fasty instead
 
--My pc crying because chrome have very good Uİ
+-WinUİ 3
 -
+Very Windows 11 Uİ
+
 Use Fasty no ai thingys
 -
 -We make default search engine as DuckDuckGo and we deleted all Aİ Buttons and pop-ups no more dont wanted things

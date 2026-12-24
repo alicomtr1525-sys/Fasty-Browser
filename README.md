@@ -1,26 +1,35 @@
-<img width="1024" height="1024" alt="fasty-icon" src="https://github.com/user-attachments/assets/e092999a-2c22-467d-8df0-9809244ddbce" />
-# Fasty-Browser
--
+<p align="center"><img src="app/icon.svg" width="160" alt="Fasty rabbit icon"></p>
 
-Fast And Light Chromium Browser
+# Fasty
 
--What the hell is Fasty?
--
+A minimal DuckDuckGo-based browser for Windows, built on Electron with a Windows 11 style interface.
 
-its a browser with chromium but the goal is its faster than others
+## Features
 
--Chrome is eating my ram
--
-Use fasty instead
+- First-run setup: light, dark or automatic theme, tabs on or off, language
+- Simple tab bar and address bar, one renderer process per tab
+- Search suggestions on the start page
+- Optional experimental memory saving, including sleeping idle tabs
+- Custom start page with your own background image
+- Hides promotions and AI prompts on search result pages
+- English and Turkish
 
--WinUİ 3
--
-Very Windows 11 Uİ
--
--We make default search engine as DuckDuckGo and we deleted all Aİ Buttons and pop-ups no more dont wanted things
+## Shortcuts
 
--Free
--
+Ctrl+T, Ctrl+W, Ctrl+Tab, Ctrl+L, Ctrl+R / F5, Alt+Left / Right, Ctrl +/-/0
 
--Credits
-aliusta72
+## Requirements
+
+64-bit Windows 10 or 11.
+
+## Building (Linux)
+
+1. Download `electron-v45.8.2-win32-x64.zip` from the Electron releases and extract it to `win/`.
+2. Rename `win/electron.exe` to `Fasty.exe` and delete `win/resources/default_app.asar`.
+3. Run `makensis fasty.nsi`.
+
+## Known limitations
+
+- No automatic updates.
+- No history, bookmarks or extension support.
+- The installer is unsigned, so SmartScreen may warn you.
